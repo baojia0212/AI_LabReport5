@@ -14,9 +14,16 @@ Try out the live app below!!
 
 - **Live app:** https://ai-labreport5-computer-vision-image-classification.streamlit.app/
 
-## Screenshots Output
+## Screenshots Example Output
+### Test 1: Golden Retriever
+![Golden Retriever](screenshots/Golden Retriever.png)
 
+### Test 2: Sports Car
+Blurred Golden Retriever
+![Blur Golden Retriever](screenshots/Blur Golden Retriever.png)
 
+### Test 3: Sports Car
+![Sports Car](screenshots/Sport Car.png)
 
 ## Features
 
