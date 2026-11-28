@@ -87,7 +87,7 @@ pip install -r requirements.txt
 Run the Streamlit application:
 
 ```bash
-streamlit run Computer_Vison.py
+streamlit run computer_vison.py
 ```
 
 An internet connection is required to download the pre-trained ResNet18 weights when running the application for the first time.
