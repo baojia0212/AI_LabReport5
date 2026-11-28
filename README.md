@@ -16,14 +16,13 @@ Try out the live app below!!
 
 ## Screenshots Example Output
 ### Test 1: Golden Retriever
-![Golden Retriever](screenshot/Golden Retriever.png)
+![Golden Retriever](screenshot/Golden%20Retriever.png)
 
-### Test 2: Sports Car
-Blurred Golden Retriever
-![Blur Golden Retriever](screenshot/Blur Golden Retriever.png)
+### Test 2: Blurred Golden Retriever
+![Blurred Golden Retriever](screenshot/Blur%20Golden%20Retriever.png)
 
 ### Test 3: Sports Car
-![Sports Car](screenshot/Sport Car.png)
+![Sports Car](screenshot/Sport%20Car.png)
 
 ## Features
 
